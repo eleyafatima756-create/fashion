@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#dbeafe,#f8fafc);
+}
+
+.contact-box{
+    width:800px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.contact-box h2{
+    margin-bottom:25px;
+    color:#0f172a;
+    font-size:32px;
+}
+
+.input-box{
+    width:100%;
+    margin-bottom:18px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:14px;
+    border:2px solid #cbd5e1;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,0.3);
+}
+
+.input-box textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2563eb;
+    transform:scale(1.03);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contact-box">
+
+    <h2>Contact Us</h2>
+
+    <div class="input-box">
+        <input type="text" placeholder="Your Name">
+    </div>
+
+    <div class="input-box">
+        <input type="email" placeholder="Your Email">
+    </div>
+
+    <div class="input-box">
+        <textarea placeholder="Your Message"></textarea>
+    </div>
+
+    <button>Send Message</button>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion About Section</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to right, #ffe6f0, #fff5f8);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:40px;
+    }
+
+    .about-section{
+      width:100%;
+      max-width:1100px;
+    }
+
+    .about-box{
+      background:white;
+      border-radius:25px;
+      padding:40px;
+      display:flex;
+      align-items:center;
+      gap:40px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+      transition:0.4s ease;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .about-box:hover{
+      transform:translateY(-10px);
+      box-shadow:0 20px 45px rgba(255, 105, 180, 0.35);
+    }
+
+    .about-box::before{
+      content:'';
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:6px;
+      background:linear-gradient(to right,#ff4f9b,#ff9ac6);
+    }
+
+    .about-image img{
+      width:350px;
+      border-radius:20px;
+      transition:0.5s;
+      box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .about-image img:hover{
+      transform:scale(1.05);
+    }
+
+    .about-content h1{
+      font-size:42px;
+      color:#ff4f9b;
+      margin-bottom:20px;
+    }
+
+    .about-content p{
+      font-size:17px;
+      line-height:1.8;
+      color:#555;
+      margin-bottom:25px;
+    }
+
+    .about-btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:linear-gradient(to right,#ff4f9b,#ff85b5);
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      font-size:16px;
+      transition:0.4s;
+      box-shadow:0 8px 18px rgba(214, 44, 118, 0.35);
+    }
+
+    .about-btn:hover{
+      background:linear-gradient(to right,#ff2e86,#ff6faa);
+      transform:scale(1.08);
+      box-shadow:0 12px 25px rgba(183, 9, 84, 0.5);
+    }
+
+    @media(max-width:850px){
+      .about-box{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .about-image img{
+        width:100%;
+        max-width:320px;
+      }
+
+      .about-content h1{
+        font-size:34px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="about-section">
+
+    <div class="about-box">
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1000&auto=format&fit=crop" alt="Fashion">
+      </div>
+
+      <div class="about-content">
+        <h1>About Our Fashion Brand</h1>
+
+        <p>
+          Welcome to our fashion world where elegance meets modern style. 
+          We bring trendy eastern and western outfits designed with love, 
+          creativity, and premium quality. Our mission is to make every girl 
+          feel confident, stylish, and beautiful in every season.
+        </p>
+
+        <p>
+          From casual wear to luxury collections, we create fashion that 
+          matches your personality and gives you a classy look every day.
+        </p>
+
+        <a href="#" class="about-btn">Explore Collection</a>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

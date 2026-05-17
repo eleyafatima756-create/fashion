@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boys Collection Fashion Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            background-color: rgb(215, 218, 222);
+        }
+        
+        body {
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #0b1f3a;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .collection {
+            padding: 40px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .item {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 220px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .item:hover {
+            transform: scale(1.05);
+        }
+
+        .item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .item h3 {
+            margin: 15px 0 10px 0;
+            color: #333;
+            min-height: 55px;
+        }
+        
+        .item p {
+            color: #180202b7;
+            margin-bottom: 10px;
+            margin-top: auto;
+        }
+
+        .item button {
+            background: #0b1f3a;
+            color: #fff;
+            border: none;
+            padding: 20px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            margin-top: 10px;
+        }
+
+        .item button:hover {
+            background: #103b69;
+        }
+
+        h2 {
+          
+    display: inline-block;
+    width: fit-content;
+    padding: 12px 30px;
+    background: #fff;
+    border-radius: 15px;
+    border: 2px solid #e5c07b;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    display: block;
+    color: #333;
+    font-size: 32px;
+    font-weight: bold;
+    transition: 0.3s ease;
+   margin: 20px auto;
+   text-align: center;
+
+}
+
+h2:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    background: #fdf3e7;
+}
+
+        .container {
+            width: 90%;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Boys Collection Fashion Store</h1>
+    </header>
+
+    <div class="container">
+        <h2>Traditional and office wear collection</h2>
+        <div class="collection">
+            <!-- Shalwar Kameez Items (at least 20) -->
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/f5/34/2c/f5342cb83b128ebcc84852d3b27a17d0.jpg">
+                <h3>Black Shalwar Kameez</h3>
+                <p>Rs. 5,500</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/8c/ca/82/8cca82980b6cd9df39386ce27ab73e76.jpg">
+                <h3>White Traditional Shalwar Kameez</h3>
+                <p>Rs. 4,800</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/86/4c/df/864cdf4fbcac6afb969963fb5d091498.jpg">
+                <h3>Classic Brown Shalwar Kameez</h3>
+                <p>Rs. 6,200</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/b2/e3/d7/b2e3d7b86783931926007828cff0da18.jpg">
+                <h3>Pakistani Kurta Style</h3>
+                <p>Rs. 5,200</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/70/72/48/707248074029bb0a961e61ed6ae0aff8.jpg">
+                <h3>Stylish Waistcoat Shalwar</h3>
+                <p>Rs. 8,500</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/51/63/4d/51634d227fa99fb46ea2c6e896c8819e.jpg" alt="Royal Blue Kameez">
+                <h3>Royal Blue Kameez</h3>
+                <p>Rs. 6,800</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/17/34/51/1734514916e2850ff96827679ebbca6a.jpg"alt="Luxury Men Suit">
+                <h3>Luxury Men Suit</h3>
+                <p>Rs. 9,000</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/50/2d/03/502d034dcd39bf3ace74574af58af755.jpg" alt="Traditional Kurta">
+                <h3>Traditional Kurta</h3>
+                <p>Rs. 4,200</p>
+                <button>Buy Now</button>
+            </div>
+            <!-- Add more Shalwar Kameez items here up to 20... -->
+              <div class="item">
+                <img src="https://i.pinimg.com/1200x/20/fb/d8/20fbd8312afe49155f22e1842fe51521.jpg" alt="Traditional Kurta">
+                <h3>suit with waistcoat</h3>
+                <p>Rs. 4,600</p>
+                <button>Buy Now</button>
+            </div>
+              <div class="item">
+                <img src="https://i.pinimg.com/736x/a3/8a/b3/a38ab39f048b97691a67a71d32cfa694.jpg" alt="Traditional Kurta">
+                <h3>man light grey suit </h3>
+                <p>Rs. 7000</p>
+                <button>Buy Now</button>
+            </div>
+              <div class="item">
+                <img src="https://i.pinimg.com/736x/1a/24/8c/1a248ce6b980cf7815abd8e43a70a482.jpg" alt="Traditional Kurta">
+                <h3>blue full suit </h3>
+                <p>Rs. 6000</p>
+                <button>Buy Now</button>
+            </div>
+                <div class="item">
+                <img src="https://i.pinimg.com/736x/0d/34/2b/0d342bce3ca6de2a75206feda7dfce8a.jpg">
+                <h3> men's slim-fit olive green suit </h3>
+                <p>Rs.7,600</p>
+                <button>Buy Now</button>
+        </div>
+               <div class="item">
+                <img src="https://i.pinimg.com/736x/dc/bb/7a/dcbb7a196b3bc6fdf32317e416e417a3.jpg">
+                <h3>modern smart-casual men's outfit </h3>
+                <p>Rs.6,800</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/736x/58/dd/c6/58ddc6ec38de1ae34783c74a64e4976b.jpg" >
+                <h3>Elegant Mens Outfit </h3>
+                <p>Rs.6,600</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/736x/fc/80/b8/fc80b8314b5c043dc3f881692710fd67.jpg" >
+                <h3>Mens White Suit Style</h3>
+                <p>Rs.8,900</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/736x/2c/43/03/2c4303abcf8d9ca4daed8208338b0492.jpg" >
+                <h3>Black suit men</h3>
+                <p>Rs.7000</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/736x/c8/25/00/c82500cf0a14a6a0d80d27d5a4547dd7.jpg">
+                <h3>Mens Modern Dark Green suit</h3>
+                <p>Rs.9,500</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/736x/88/e1/6e/88e16e95eed1c59c6aefa4783e0fda02.jpg" >
+                <h3>Men Office Wear Outfit </h3>
+                <p>Rs.8,600</p>
+                <button>Buy Now</button>
+                </div>
+        <h2>Pant Shirt Collection</h2>
+        <div class="collection">
+            <!-- Pant Shirt Items (at least 20) -->
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/64/6a/8c/646a8cb98a60879833e46afc7cd24f86.jpg" alt="Fancy Groom Dress">
+                <h3>Fancy Groom Dress</h3>
+                <p>Rs. 12,000</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/dd/89/b0/dd89b04afad3207c7d79de37135c7926.jpg" alt="Black Shirt Style">
+                <h3>Black Shirt Style</h3>
+                <p>Rs. 4,000</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/37/1c/bc/371cbcb825c48d1c74427567f4c47b31.jpg" alt="Yellow Pant Shirt">
+                <h3>Yellow Pant Shirt</h3>
+                <p>Rs. 4,800</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/f9/c5/e0/f9c5e033a55b90be90d010ad571eedc9.jpg" alt="Blue Formal Shirt">
+                <h3>Blue Formal Shirt</h3>
+                <p>Rs. 3,900</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/13/d8/39/13d8390856f4575bce22899a987e28a6.jpg" alt="Red Casual Shirt">
+                <h3>Red Casual Shirt</h3>
+                <p>Rs. 3,500</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/d0/7c/de/d07cde1370966f573c10a7d47a4f1438.jpg" alt="Green Summer Shirt">
+                <h3>Green Summer Shirt</h3>
+                <p>Rs. 3,700</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/736x/5e/9f/62/5e9f62978e44c0bfa220a96c0402e41d.jpg" alt="Black Formal Pant Shirt">
+                <h3>Black Formal Pant Shirt</h3>
+                <p>Rs. 5,000</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="item">
+                <img src="https://i.pinimg.com/1200x/0b/2f/a0/0b2fa07e4667f484e8d524f69ff7cbba.jpg" alt="White Office Shirt">
+                <h3>White office shirt</h3>
+                <p>Rs</p>
+                <button>Buy Now</button>
+            </div>
+            <!-- Add more Pant Shirt items here up to 20... -->
+              <div class="item">
+                <img src="https://i.pinimg.com/1200x/75/ad/ff/75adff255759141bff94c86bca79ac6e.jpg" >
+                <h3>machine cote monopotto shirt</h3>
+                <p>Rs 2300</p>
+                <button>Buy Now</button>
+            </div>
+               <div class="item">
+                <img src="https://i.pinimg.com/736x/ed/c6/d5/edc6d5a6c08316dc77d254c637abe511.jpg" >
+                <h3>Mens hawain shirt</h3>
+                <p>Rs 1100</p>
+                <button>Buy Now</button>
+            </div>
+              <div class="item">
+                <img src="https://i.pinimg.com/736x/2a/45/54/2a45546c39ad2d055e7a01c708c8531b.jpg" >
+                <h3>men Casual shirt </h3>
+                <p>Rs 2200</p>
+                <button>Buy Now</button>
+        </div>
+          <div class="item">
+                <img src="https://i.pinimg.com/736x/6c/f7/20/6cf7204299eb6c0f13204ff1fd3dd71a.jpg">
+                <h3>Mens Korean Style Wide Leg Pants</h3>
+                <p>Rs 3500</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/1200x/08/d3/cf/08d3cfffdd98eb2d5f3017ff87b02402.jpg">
+                <h3>Men lineen shirt</h3>
+                <p>Rs 2300</p>
+                <button>Buy Now</button>
+                </div>
+                  <div class="item">
+                <img src="https://i.pinimg.com/1200x/79/db/06/79db06f31ef1cfc2f28f47f3d48fd443.jpg" >
+                <h3>men casual loose solid color</h3>
+                <p>Rs 2500</p>
+                <button>Buy Now</button>
+                  </div>
+                     <div class="item">
+                <img src="https://i.pinimg.com/736x/b4/85/d3/b485d33fd748a287d0ea6eac6e00d833.jpg" >
+                <h3>casual style suit</h3>
+                <p>Rs 6500</p>
+                <button>Buy Now</button>
+                     </div>
+                        <div class="item">
+                <img src="https://i.pinimg.com/736x/24/6d/26/246d2658c342e8014ba25c71c147e2c2.jpg" >
+                <h3>Summer outfit man</h3>
+                <p>Rs 4800</p>
+                <button>Buy Now</button>
+                        </div>
+                           <div class="item">
+                <img src="https://i.pinimg.com/736x/24/15/db/2415db59e3a048146f787cc28582661b.jpg" >
+                <h3>Summer outfit man</h3>
+                <p>Rs 5000</p>
+                <button>Buy Now</button>
+                           </div>
+                              <div class="item">
+                <img src="https://i.pinimg.com/736x/03/f4/dd/03f4dd01a6b802a18469489ede45c52f.jpg" >
+                <h3>mens blue check shirt</h3>
+                <p>Rs 2300</p>
+                <button>Buy Now</button>
+                           </div>
+    <footer>
+        <p> 2026 Boys Collection Fashion Store. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
