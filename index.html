@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FashionFrenzy.</title>
+ <style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#cbc1ae;
+color:#111;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#7c4dff;
+}
+ nav{
+     display: flex;
+  gap: 45px;
+  justify-content: center;
+  align-items: center;
+ 
+  padding: 20px;
+ }
+nav a{ 
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #ff4b91, #6c63ff);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: 0.4s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+}
+
+nav a:hover{
+color:#7c4dff;
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  box-shadow: 0 10px 20px rgba(0,114,255,0.6);
+}
+
+.icons i{
+margin-left:15px;
+font-size:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.icons i:hover{
+color:#7c4dff;
+transform:scale(1.2);
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1400&auto=format&fit=crop') center/cover;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:24px;
+margin-bottom:20px;
+}
+
+.hero-content button{
+padding:15px 40px;
+border:none;
+background:#7c4dff;
+color:white;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.hero-content button:hover{
+background:black;
+transform:translateY(-5px);
+}
+
+.category-section,
+.products-section{
+padding:80px 8%;
+}
+
+.category-section h2,
+.products-section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.category-card{
+position:relative;
+overflow:hidden;
+border-radius:25px;
+}
+
+.category-card img{
+width:650px;
+height:700px;
+object-fit:cover;
+transition:0.5s;
+ /* transform:translateY(490px)  */
+}
+
+.category-card:hover img{
+transform:scale(1.1);
+}
+
+.category-text{
+position:absolute;
+bottom:20px;
+left:20px;
+color:white;
+}
+
+.category-text a{
+display:inline-block;
+margin-top:10px;
+padding:10px 25px;
+background:white;
+color:black;
+text-decoration:none;
+border-radius:30px;
+}
+
+.products-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:white;
+padding:20px;
+border-radius:25px;
+text-align:center;
+transition:0.4s;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+}
+
+.product-card img{
+width:100%;
+height:500px;
+object-fit:cover;
+border-radius:20px;
+animation-duration: 5s;
+}
+
+.product-card h3{
+margin-top:15px;
+}
+
+.product-card p{
+margin:10px 0;
+font-weight:700;
+color:#3d16a8;
+}
+
+.product-card button{
+padding:12px 25px;
+border:none;
+background:#5336a2;
+color:white;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.product-card button:hover{
+background:rgba(0, 0, 0, 0.534);
+}
+
+footer{
+background:rgba(0, 0, 0, 0.815);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+header{
+flex-direction:column;
+}
+
+.hero-content h1{
+font-size:40px;
+}
+}
+ </style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FashionFrenzy.</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+<div class="logo">FashionFrenzy.</div>
+
+<nav>
+<a href="home  .html">Home</a>
+<a href="girls.html">Girls</a>
+<a href="boys.html">Boys</a>
+<a href="shop.html">Shop</a>
+<a href="about uss.html">About</a>
+<a href="contact us.html">Contact</a>
+</nav>
+
+<div class="icons">
+<i class="fa-solid fa-heart"></i>
+<i class="fa-solid fa-cart-shopping"></i>
+</div>
+</header>
+
+<section class="hero">
+<div class="overlay"></div>
+<div class="hero-content">
+<h1>Everyday Fashion Collection</h1>
+<p>Premium Girls & Boys Fashion</p>
+<button>Shop Now</button>
+</div>
+</section>
+
+<section class="category-section">
+<h2>Shop By Category</h2>
+
+<div class="categories">
+
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1000&auto=format&fit=crop">
+<div class="category-text">
+<h3>Girls Collection</h3>
+<a href="girls.html">Explore</a>
+</div>
+</div>
+
+<div class="category-card">
+<img src="https://i.pinimg.com/736x/be/4d/33/be4d330cb0f90c3dd7de3950ec177480.jpg">
+<div class="category-text">
+<h3>Boys Collection</h3>
+<a href="boys.html">Explore</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="products-section">
+<h2>Best Sellers</h2>
+
+<div class="products-grid">
+
+<div class="product-card">
+<img src="https://i.pinimg.com/736x/57/ee/96/57ee963f33b9a85b4333cba51d122a7b.jpg">
+<h3>Floral Kurti</h3>
+<p>₹899</p>
+<button>Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://i.pinimg.com/1200x/8a/33/f7/8a33f73548ef8a96be7232acb3379d5d.jpg">
+<h3>Oversized Hoodie</h3>
+<p>₹1299</p>
+<button>Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://i.pinimg.com/736x/6e/ec/5c/6eec5cbcf537397e89afe499985b37a5.jpg">
+<h3>Summer Top</h3>
+<p>₹699</p>
+<button>Add To Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://i.pinimg.com/736x/86/1e/db/861edb774713e55852829e41dbe73e77.jpg">
+<h3>Casual Shirt</h3>
+<p>₹1099</p>
+<button>Add To Cart</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+<h2>Fashion frenzy Fashion Store</h2>
+<p>Premium Fashion Brand</p>
+</footer>
+</body>
+</html>
